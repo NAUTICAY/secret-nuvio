@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Usage: bash rebrand.sh path/to/NuvioTV   (needs branding/icon.png and branding/banner.png)
 set -euo pipefail
-APP_NAME="My TV"                 # no & < > | characters
-APP_ID="com.yourname.mytv"
+APP_NAME="MGM+"                 # no & < > | characters
+APP_ID="com.lol.lmao"
 REPO="${GITHUB_REPOSITORY:-yourname/yourrepo}"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 cd "$1"
